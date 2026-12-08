@@ -15,7 +15,7 @@ const dataXien = {
 
 const dataXienNhay = {
 	title: 'XN',
-	data: [1.1, 1.15, 1.2]
+	data: [1.1, 1.15, 1.2, 1.25]
 }
 
 const dataBaCang = {
